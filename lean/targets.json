@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ec46062e0e605064303f5bf3b7246f9067624ba118cec34e39e61dbac5e45d27",
-      "source": {
-        "revision": "66079910e63afc144fbe10671390b2b2c9093f3f",
-        "path": "README.md",
-        "sha256": "b8c4c6b5111e70d7fb1705a587dd8857d2144ffa21aa9b53c832fb7f4cbb724e",
-        "authors": [
-          "Farzin Salek",
-          "Amir-Reza Negari",
-          "Graeme Smith",
-          "Jens Eisert",
-          "Debbie Leung"
-        ],
-        "locator": "Supplement section S5, printed page S6, three-copy sentence, first exact value cited",
-        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the all-copy noiseless result. Adesso cites this instance. The local calculation gives explicit signed matrices and verifies the corresponding support and entropy in each sector."
-      },
       "reading": {
         "en": {
           "statement": "At $s=1$, $E_F(\\rho_3(1))=G_F(\\rho_3(1))=2$ bits.",
@@ -39,7 +23,47 @@
           "title": "三份无噪声费米子对的形成纠缠为两比特",
           "value": "核验无噪声端点，并给出可形式化的有限矩阵模型。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Both endpoint parity sectors are well-defined. The active support in either sector has rank one.",
+        "correspondence": {
+          "conclusion": "At $s=1$, $E_F(\\rho_3(1))=G_F(\\rho_3(1))=2$ bits.",
+          "correspondence": "Each endpoint active sector is rank one. Its coefficient matrix is a scaled signed permutation, so the local reduced state is one quarter of the identity. The spectator occupations give a Gaussian ensemble of the full physical state with the same cost. The support spectrum supplies the lower bound.",
+          "definitions": "The active stabilizers and actual total-parity projectors give the matrices of both normalized sectors. The branch entropy uses all four squared Schmidt values in bits.",
+          "hypotheses": "Use the fermionic product $\\rho_m(s)=\\tau_s^{\\otimes m}$, where $\\tau_s=(I-is\\gamma_2\\gamma_3)/4$ and $0\\le s\\le1$. Group Alice's modes before Bob's modes with the signs forced by the canonical anticommutation relations. The physical roof $E_F$ minimizes the average base-two von Neumann entropy of Alice's marginal over pure branches of definite total parity. The Gaussian roof $G_F$ also requires all branches to be pure fermionic Gaussian states.",
+          "reviewer": "site-review-YDrXy5xKvZu2VfJ-1zvVrkmWRcC_s2tmXZvWNGwBA6w",
+          "scope": "The selected three-copy argument on the physical bipartite cut, with the cited smaller-copy prerequisite.",
+          "source_statement": "At $s=1$, $E_F(\\rho_3(1))=G_F(\\rho_3(1))=2$ bits."
+        },
+        "dependencies": "The fixed Adesso and Salek editions give the CAR and parity conventions. The Lean file imports Mathlib.",
+        "domains": "Complex finite amplitudes and real ensemble weights. Natural finite ensemble sizes.",
+        "evidence": {
+          "audit_sha256": "04d51c2fd16a54558f9e06626556375d6c9ff47727bcb1e43d79705a2ac10535",
+          "owner_pull_request": 1,
+          "proposal_sha256": "074a4799b4a4b04a3f8634625ce18bcbde7b3b5bb297dd2aa2d6580c604a56d6"
+        },
+        "nonvacuity": "The simultaneous stabilizer eigenvectors are Gaussian and give cost two in each sector.",
+        "preparer": "site-publication-66079910e63afc144fbe10671390b2b2c9093f3f",
+        "reviewer": "site-review-YDrXy5xKvZu2VfJ-1zvVrkmWRcC_s2tmXZvWNGwBA6w",
+        "source_sha256": "b8c4c6b5111e70d7fb1705a587dd8857d2144ffa21aa9b53c832fb7f4cbb724e",
+        "target_digest": "ec46062e0e605064303f5bf3b7246f9067624ba118cec34e39e61dbac5e45d27"
+      },
+      "source": {
+        "authors": [
+          "Farzin Salek",
+          "Amir-Reza Negari",
+          "Graeme Smith",
+          "Jens Eisert",
+          "Debbie Leung"
+        ],
+        "locator": "Supplement section S5, printed page S6, three-copy sentence, first exact value cited",
+        "path": "README.md",
+        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the all-copy noiseless result. Adesso cites this instance. The local calculation gives explicit signed matrices and verifies the corresponding support and entropy in each sector.",
+        "revision": "66079910e63afc144fbe10671390b2b2c9093f3f",
+        "sha256": "b8c4c6b5111e70d7fb1705a587dd8857d2144ffa21aa9b53c832fb7f4cbb724e"
+      },
+      "state": "ready",
+      "target_digest": "ec46062e0e605064303f5bf3b7246f9067624ba118cec34e39e61dbac5e45d27"
     }
   }
 }

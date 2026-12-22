@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At this endpoint the sector is pure even though local spectator modes can still be mixed.",
+      "clause": "noiselessendpoint",
+      "conclusion": "Four equal squared Schmidt values give two bits. Every positive weight vector in a decomposition of a rank-one density lies in its range.",
+      "definitions": "The three commuting correlations fixed to their positive signs and one parity leave a rank-one sector. The branch cost sums four eigenvalue entropy terms in base two.",
+      "dependencies": "Each sector has equal probability. Appending occupation eigenstates of the two spectators preserves the achievable cost, and the spectator measurement gives the reverse bound.",
+      "hypotheses": "The same active modes and sector normalization apply at the endpoint with zero support on the other joint signs.",
+      "nonvacuity": "The pure joint stabilizer vector has Gaussian form and is itself an admissible ensemble.",
+      "quantifiers": "The endpoint parameter is exactly one and both Boolean choices of parity and roof are tested.",
+      "scope_and_credit": "Salek and collaborators give the exact all-copy result in the noiseless case. Adesso S5 checks that the optimizations recover its three-copy value.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "074a4799b4a4b04a3f8634625ce18bcbde7b3b5bb297dd2aa2d6580c604a56d6",
+  "repository": "lean4human/L4H-20261222-011222-A640-NoiselessThreeCopyFermionicFormationValue",
+  "reviewer_operation": "site-review-YDrXy5xKvZu2VfJ-1zvVrkmWRcC_s2tmXZvWNGwBA6w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The three commuting correlations fixed to their positive signs and one parity leave a rank-one sector. The branch cost sums four eigenvalue entropy terms in base two. The same active modes and sector normalization apply at the endpoint with zero support on the other joint signs. Four equal squared Schmidt values give two bits. Every positive weight vector in a decomposition of a rank-one density lies in its range. Each sector has equal probability. Appending occupation eigenstates of the two spectators preserves the achievable cost, and the spectator measurement gives the reverse bound.",
+  "source_digest": "b8c4c6b5111e70d7fb1705a587dd8857d2144ffa21aa9b53c832fb7f4cbb724e",
+  "target_id": "proposition"
+}

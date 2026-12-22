@@ -9,5 +9,37 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-011222-A640-NoiselessThreeCopyFermionicFormationValue",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ec46062e0e605064303f5bf3b7246f9067624ba118cec34e39e61dbac5e45d27",
+      "source": {
+        "revision": "66079910e63afc144fbe10671390b2b2c9093f3f",
+        "path": "README.md",
+        "sha256": "b8c4c6b5111e70d7fb1705a587dd8857d2144ffa21aa9b53c832fb7f4cbb724e",
+        "authors": [
+          "Farzin Salek",
+          "Amir-Reza Negari",
+          "Graeme Smith",
+          "Jens Eisert",
+          "Debbie Leung"
+        ],
+        "locator": "Supplement section S5, printed page S6, three-copy sentence, first exact value cited",
+        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the all-copy noiseless result. Adesso cites this instance. The local calculation gives explicit signed matrices and verifies the corresponding support and entropy in each sector."
+      },
+      "reading": {
+        "en": {
+          "statement": "At $s=1$, $E_F(\\rho_3(1))=G_F(\\rho_3(1))=2$ bits.",
+          "title": "Two bits of formation entanglement for three noiseless fermion pairs",
+          "value": "The noiseless three-copy value specializes Salek and colleagues' exact all-copy theorem. A direct calculation gives a single supporting active vector in each parity, with four equally weighted Schmidt eigenvalues."
+        },
+        "zh": {
+          "statement": "在 $s=1$ 时，$E_F(\\rho_3(1))=G_F(\\rho_3(1))=2$ 比特。",
+          "title": "三份无噪声费米子对的形成纠缠为两比特",
+          "value": "核验无噪声端点，并给出可形式化的有限矩阵模型。"
+        }
+      }
+    }
+  }
 }
